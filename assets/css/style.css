@@ -1,0 +1,115 @@
+/* ============================================ */
+/* CAFÉSENSE - ESTILOS BASE Y HEADER (BEM)     */
+/* ============================================ */
+
+/* -------------------------------------------- */
+/* 1. RESET Y VARIABLES GENERALES               */
+/* -------------------------------------------- */
+:root {
+  --color-primary: #2e7d32;       /* Verde agrícola principal */
+  --color-secondary: #4e342e;     /* Café oscuro de marca */
+  --color-bg-light: #f9f9f9;      /* Fondo claro de página */
+  --color-text-dark: #212121;     /* Texto principal */
+  --color-text-muted: #666666;    /* Texto secundario */
+  --color-white: #ffffff;         /* Blanco */
+  --border-color: #e0e0e0;        /* Bordes sutiles */
+  --font-main: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth; /* Desplazamiento fluido al hacer clic en menú */
+}
+
+/* -------------------------------------------- */
+/* 2. REGLA DE CENTRADO EN EL BODY (CLASE UTP)  */
+/* -------------------------------------------- */
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-bg-light);
+  color: var(--color-text-dark);
+  margin: 0;
+  padding: 0;
+  width: 1200px;           /* Ancho fijo de contenedor principal enseñado en clase */
+  margin-left: auto;       /* Centrado automático a la izquierda */
+  margin-right: auto;      /* Centrado automático a la derecha */
+}
+
+/* -------------------------------------------- */
+/* 3. ESTILOS DEL HEADER CON NOMENCLATURA BEM   */
+/* -------------------------------------------- */
+
+/* Bloque (Block) Principal */
+.main-header {
+  background-color: var(--color-white);
+  border-bottom: 2px solid var(--border-color);
+  padding: 15px 20px;
+}
+
+/* Elemento (Element): Contenedor interno */
+.main-header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Elemento (Element): Marca (Logo + Título) */
+.main-header__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Elemento (Element): Logo */
+.main-header__logo {
+  font-size: 1.8rem;
+}
+
+/* Elemento (Element): Título H1 */
+.main-header__title {
+  font-size: 1.5rem;
+  color: var(--color-secondary);
+  margin: 0;
+}
+
+/* Elemento (Element): Navegación */
+.main-header__nav {
+  display: flex;
+}
+
+/* Elemento (Element): Lista UL */
+.main-header__list {
+  display: flex;
+  list-style: none; /* Quita los puntos/viñetas por defecto */
+  margin: 0;
+  padding: 0;
+  gap: 20px;
+}
+
+/* Elemento (Element): Ítem LI */
+.main-header__item {
+  margin: 0;
+}
+
+/* Elemento (Element): Enlace A */
+.main-header__link {
+  text-decoration: none; /* Quita el subrayado azul por defecto */
+  color: var(--color-secondary);
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 5px 0;
+  transition: color 0.3s ease;
+}
+
+.main-header__link:hover {
+  color: var(--color-primary);
+}
+
+/* Modificador (Modifier): Enlace activo/destacado */
+.main-header__link--active {
+  color: var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+}
