@@ -113,3 +113,140 @@ body {
   color: var(--color-primary);
   border-bottom: 2px solid var(--color-primary);
 }
+
+/* ============================================ */
+/* 4. ESTILOS DE LA SECCIÓN HERO / BANNER       */
+/* ============================================ */
+.hero-banner {
+  background-color: var(--color-white);
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.hero-banner__container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-banner__title {
+  font-size: 2.5rem;
+  color: var(--color-secondary);
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-banner__subtitle {
+  font-size: 1.2rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.hero-banner__actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.hero-banner__button {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+/* Modificadores (Modifiers) de Botones */
+.hero-banner__button--primary {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border: 2px solid var(--color-primary);
+}
+
+.hero-banner__button--primary:hover {
+  background-color: #1b5e20;
+  border-color: #1b5e20;
+}
+
+.hero-banner__button--secondary {
+  background-color: transparent;
+  color: var(--color-secondary);
+  border: 2px solid var(--color-secondary);
+}
+
+.hero-banner__button--secondary:hover {
+  background-color: var(--color-secondary);
+  color: var(--color-white);
+}
+
+/* ============================================ */
+/* 5. ESTILOS DE LA SECCIÓN PROBLEMA            */
+/* ============================================ */
+.problem-section {
+  padding: 60px 20px;
+  background-color: var(--color-bg-light);
+}
+
+.problem-section__header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.problem-section__title {
+  font-size: 2rem;
+  color: var(--color-secondary);
+  margin-bottom: 15px;
+}
+
+.problem-section__lead {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.problem-section__grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Tarjeta del Problema (Block: problem-card) */
+.problem-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 25px;
+  flex: 1; /* Distribuye el espacio de forma equitativa entre las 3 tarjetas */
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.problem-card:hover {
+  transform: translateY(-5px); /* Efecto de elevación al pasar el mouse */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.problem-card__icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.problem-card__title {
+  font-size: 1.25rem;
+  color: var(--color-secondary);
+  margin-bottom: 10px;
+}
+
+.problem-card__text {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  margin: 0;
+}
