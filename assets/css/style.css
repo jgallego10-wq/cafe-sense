@@ -581,3 +581,88 @@ body {
   color: #b0bec5;
   margin: 0;
 }
+
+/* ============================================ */
+/* 10. DISEÑO ADAPTABLE / MEDIA QUERIES (MÓVIL) */
+/* ============================================ */
+
+/* Adaptación para pantallas de tablets (hasta 1024px) */
+@media (max-width: 1024px) {
+  body {
+    width: 100%;
+    padding: 0 15px;
+  }
+}
+
+/* Adaptación para pantallas de teléfonos móviles (hasta 768px) */
+@media (max-width: 768px) {
+  /* 1. Ancho del contenedor general */
+  body {
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  /* 2. Header y Menú de Navegación */
+  .main-header__container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .main-header__list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 15px;
+  }
+
+  /* 3. Banner Hero */
+  .hero-banner {
+    padding: 40px 15px;
+  }
+
+  .hero-banner__title {
+    font-size: 1.8rem;
+  }
+
+  .hero-banner__subtitle {
+    font-size: 1rem;
+  }
+
+  .hero-banner__actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-banner__button {
+    width: 100%;
+  }
+
+  /* 4. Apilado vertical de tarjetas (Problema, Solución, Características y Equipo) */
+  .problem-section__grid,
+  .solution-section__grid,
+  .features-section__grid,
+  .team-section__grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .feature-card,
+  .team-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  /* 5. Pie de página (Footer) en columna única */
+  .main-footer__container {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .main-footer__brand {
+    justify-content: center;
+  }
+
+  .main-footer__subtitle {
+    border-bottom: none;
+  }
+}
