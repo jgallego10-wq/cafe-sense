@@ -666,3 +666,13 @@ body {
     border-bottom: none;
   }
 }
+
+/* ============================================ */
+/* ESTILO PARA EL LOGO OFICIAL EN LA CABECERA  */
+/* ============================================ */
+.main-header__logo-img {
+  height: 45px;
+  width: auto;
+  object-fit: contain;
+  vertical-align: middle;
+}
