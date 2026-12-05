@@ -408,3 +408,176 @@ body {
   line-height: 1.5;
   margin: 0;
 }
+
+/* ============================================ */
+/* 8. ESTILOS DE LA SECCIÓN EQUIPO              */
+/* ============================================ */
+.team-section {
+  padding: 60px 20px;
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.team-section__header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.team-section__title {
+  font-size: 2rem;
+  color: var(--color-secondary);
+  margin-bottom: 15px;
+}
+
+.team-section__lead {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.team-section__grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Tarjeta del Miembro del Equipo (Block: team-card) */
+.team-card {
+  background-color: var(--color-bg-light);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 30px 25px;
+  flex: 0 0 calc(50% - 15px); /* Dos tarjetas centradas */
+  max-width: 450px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.team-card__avatar-wrapper {
+  width: 70px;
+  height: 70px;
+  background-color: rgba(78, 52, 46, 0.1); /* Fondo café suave */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px auto;
+}
+
+.team-card__avatar {
+  font-size: 2.2rem;
+}
+
+.team-card__name {
+  font-size: 1.3rem;
+  color: var(--color-secondary);
+  margin-bottom: 5px;
+}
+
+.team-card__role {
+  font-size: 0.95rem;
+  color: var(--color-primary);
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.team-card__bio {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ============================================ */
+/* 9. ESTILOS DEL PIE DE PÁGINA (FOOTER)        */
+/* ============================================ */
+.main-footer {
+  background-color: var(--color-secondary);
+  color: var(--color-white);
+  padding-top: 50px;
+}
+
+.main-footer__container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 0 20px 40px 20px;
+}
+
+.main-footer__col {
+  flex: 1;
+}
+
+.main-footer__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.main-footer__logo {
+  font-size: 1.8rem;
+}
+
+.main-footer__title {
+  font-size: 1.4rem;
+  color: var(--color-white);
+  margin: 0;
+}
+
+.main-footer__description {
+  font-size: 0.9rem;
+  color: #d7ccc8; /* Texto café claro / suave */
+  line-height: 1.6;
+  margin: 0;
+}
+
+.main-footer__subtitle {
+  font-size: 1.1rem;
+  color: var(--color-white);
+  margin-bottom: 15px;
+  border-bottom: 2px solid var(--color-primary);
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.main-footer__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.main-footer__item {
+  margin-bottom: 10px;
+}
+
+.main-footer__link {
+  color: #d7ccc8;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.main-footer__link:hover {
+  color: var(--color-white);
+}
+
+.main-footer__bottom {
+  background-color: #3e2723; /* Café más oscuro para la franja inferior */
+  text-align: center;
+  padding: 15px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.main-footer__copyright {
+  font-size: 0.85rem;
+  color: #b0bec5;
+  margin: 0;
+}
