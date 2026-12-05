@@ -118,11 +118,16 @@ body {
 /* 4. ESTILOS DE LA SECCIÓN HERO / BANNER       */
 /* ============================================ */
 .hero-banner {
-  background-color: var(--color-white);
-  padding: 60px 20px;
+  background: linear-gradient(rgba(30, 50, 32, 0.75), rgba(20, 20, 20, 0.85)), 
+              url('../img/fondo_eje_cafetero_y_cafe_paisaje.avif') no-repeat center center / cover;
+  color: var(--color-white);
   text-align: center;
-  border-bottom: 1px solid var(--border-color);
+  padding: 80px 20px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
+
 
 .hero-banner__container {
   max-width: 800px;
@@ -131,14 +136,14 @@ body {
 
 .hero-banner__title {
   font-size: 2.5rem;
-  color: var(--color-secondary);
+  color: var(--color-white);
   margin-bottom: 20px;
   line-height: 1.2;
 }
 
 .hero-banner__subtitle {
   font-size: 1.2rem;
-  color: var(--color-text-muted);
+  color: #d7ccc8;
   line-height: 1.6;
   margin-bottom: 30px;
 }
@@ -675,4 +680,29 @@ body {
   width: auto;
   object-fit: contain;
   vertical-align: middle;
+}
+
+/* ============================================ */
+/* FONDO SECCIÓN SOLUCIÓN: FINCA EJE CAFETERO   */
+/* ============================================ */
+.solution-section {
+  /* Fondo sutil con degradado claro traslúcido + Fotografía de la Finca */
+  background: linear-gradient(rgba(255, 255, 255, 0.90), rgba(245, 245, 245, 0.93)), 
+              url('../img/Finca_eje_cafetero.jpg') no-repeat center center / cover;
+  padding: 60px 25px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* Imagen destacada tipo tarjeta panorámica para la sección */
+.solution-section__hero-img {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  border: 2px solid var(--color-white);
 }
