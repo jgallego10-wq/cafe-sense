@@ -250,3 +250,161 @@ body {
   line-height: 1.5;
   margin: 0;
 }
+
+/* ============================================ */
+/* 6. ESTILOS DE LA SECCIÓN SOLUCIÓN            */
+/* ============================================ */
+.solution-section {
+  padding: 60px 20px;
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.solution-section__header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.solution-section__title {
+  font-size: 2rem;
+  color: var(--color-secondary);
+  margin-bottom: 15px;
+}
+
+.solution-section__lead {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.solution-section__grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+/* Tarjeta de la Solución (Block: solution-card) */
+.solution-card {
+  background-color: var(--color-bg-light);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 30px 20px;
+  flex: 1;
+  text-align: center;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.solution-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.solution-card__badge {
+  display: inline-block;
+  width: 45px;
+  height: 45px;
+  line-height: 45px;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-weight: bold;
+  font-size: 1.1rem;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.solution-card__title {
+  font-size: 1.25rem;
+  color: var(--color-secondary);
+  margin-bottom: 12px;
+}
+
+.solution-card__text {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ============================================ */
+/* 7. ESTILOS DE LA SECCIÓN CARACTERÍSTICAS     */
+/* ============================================ */
+.features-section {
+  padding: 60px 20px;
+  background-color: var(--color-bg-light);
+}
+
+.features-section__header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.features-section__title {
+  font-size: 2rem;
+  color: var(--color-secondary);
+  margin-bottom: 15px;
+}
+
+.features-section__lead {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.features-section__grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Tarjeta de Característica (Block: feature-card) */
+.feature-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 25px;
+  flex: 0 0 calc(50% - 10px); /* 2 tarjetas por fila */
+  box-sizing: border-box;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.feature-card__icon-wrapper {
+  width: 50px;
+  height: 50px;
+  background-color: rgba(46, 125, 50, 0.1); /* Fondo verde suave */
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.feature-card__icon {
+  font-size: 1.6rem;
+}
+
+.feature-card__title {
+  font-size: 1.2rem;
+  color: var(--color-secondary);
+  margin-bottom: 10px;
+}
+
+.feature-card__text {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  margin: 0;
+}
